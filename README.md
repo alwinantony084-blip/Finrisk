@@ -1,3 +1,4 @@
+<img width="1917" height="806" alt="Screenshot 2026-07-14 184620" src="https://github.com/user-attachments/assets/85cf6b40-ca6a-4784-9e4c-da8fdab4cd10" />
 # FinRisk – AI-Powered Loan Approval Prediction
 
 🚀 **Live Demo:** https://finrisk-tau.vercel.app
@@ -154,5 +155,6 @@ http://localhost:3000
 ---
 
 ## 📸 Screenshots
+<img width="1917" height="806" alt="Screenshot 2026-07-14 184620" src="https://github.com/user-attachments/assets/58c062fc-476f-4671-94c4-927af9578709" />
 
 
