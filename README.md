@@ -155,32 +155,4 @@ http://localhost:3000
 
 ## 📸 Screenshots
 
-> Add screenshots of your application here.
 
-- Home Page
-- Prediction Form
-- Result Page
-
----
-
-## 👨‍💻 Author
-
-**Alwin Antony Babu**
-
-BCA Graduate | Data Science | Machine Learning | MERN Stack | AI Enthusiast
-
-GitHub: https://github.com/alwinantony084-blip
-
-Portfolio: https://tasknest-coral.vercel.app
-
----
-
-## ⭐ Support
-
-If you found this project helpful, consider giving it a ⭐ on GitHub!
-
----
-
-## 📄 License
-
-This project is licensed under the MIT License.
